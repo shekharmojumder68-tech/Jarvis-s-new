@@ -105,7 +105,7 @@ body {
 #h1 {
   opacity: 0;
   transform: scale(0.5);
-  animation: showtext 6s ease backwards;
+  animation: showtext 6s ease forwards;
 }
 
 @keyframes showtext {
@@ -118,7 +118,7 @@ body {
     transform: scale(1);
   }
   100% {
-    opacity: 0;
+    opacity: 1;
     transform: scale(1);
   }
 }
@@ -177,7 +177,7 @@ body {
   #h1 {
     opacity: 0;
     transform: scale(0.5);
-    animation: showtext 6s ease backwards;
+    animation: showtext 6s ease forwards;
   }
   .box {
     display: flex;
@@ -267,7 +267,7 @@ body {
   #h1 {
     opacity: 0;
     transform: scale(0.5);
-    animation: showtext 6s ease backwards;
+    animation: showtext 6s ease forwards;
   }
   .box {
     display: flex;
@@ -356,7 +356,7 @@ body {
   #h1 {
     opacity: 0;
     transform: scale(0.5);
-    animation: showtext 6s ease backwards;
+    animation: showtext 6s ease forwards;
   }
   .box {
     display: flex;
